@@ -1,0 +1,76 @@
+# Technos suivies (ordre = priorité pour le scoring)
+preferred:
+  - React
+
+techs:
+  - React
+  - Vue
+  - Angular
+  - HTML
+  - CSS
+  - Javascript
+  - TypeScript
+  - Tailwind
+  - SASS
+  - SCSS
+  - Node
+  - Next
+  - Redux
+
+# Alias pour mieux matcher dans les annonces
+aliases:
+  React:
+    - react.js
+    - reactjs
+    - react native
+  Vue:
+    - vue.js
+    - vuejs
+    - nuxt
+  Angular:
+    - angular.js
+    - angularjs
+  Javascript:
+    - javascript
+    - js
+    - es6
+    - es2020
+  TypeScript:
+    - typescript
+    - ts
+  Tailwind:
+    - tailwindcss
+    - tailwind css
+  SASS:
+    - sass
+  SCSS:
+    - scss
+  Node:
+    - node.js
+    - nodejs
+    - node js
+  Next:
+    - next.js
+    - nextjs
+  Redux:
+    - redux toolkit
+    - rtk
+  HTML:
+    - html5
+  CSS:
+    - css3
+
+# Mots-clés métier pour cibler le front
+job_keywords:
+  - frontend
+  - front-end
+  - front end
+  - react
+  - vue
+  - angular
+  - typescript
+  - javascript
+  - next.js
+  - freelance
+  - mission
+

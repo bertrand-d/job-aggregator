@@ -1,0 +1,34 @@
+name: Scrape jobs
+
+on:
+  schedule:
+    # Tous les jours à 07:00 UTC (09:00 Paris en été)
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run aggregator
+        env:
+          GOOGLE_SHEETS_ID: ${{ secrets.GOOGLE_SHEETS_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          LINKEDIN_KEYWORDS: frontend react typescript
+          LINKEDIN_LOCATION: France
+          LINKEDIN_ENABLED: "true"
+          MIN_TECH_MATCHES: "1"
+          PREFER_REACT: "true"
+          MAX_OFFER_AGE_DAYS: "30"
+          LOG_LEVEL: INFO
+        run: python -m src.main
