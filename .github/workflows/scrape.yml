@@ -1,9 +1,8 @@
 name: Scrape jobs
 
 on:
-  schedule:
-    # Tous les jours à 07:00 UTC (09:00 Paris en été)
-    - cron: "0 7 * * *"
+  # Cron désactivé (évitait des erreurs quotidiennes si secrets manquants / sources KO).
+  # Relancer manuellement via Actions → "Scrape jobs" → Run workflow.
   workflow_dispatch:
 
 jobs:

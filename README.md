@@ -74,14 +74,14 @@ python -m src.main --dry-run
 python -m src.main
 ```
 
-## GitHub Actions (cron quotidien)
+## GitHub Actions (manuel uniquement)
 
 Secrets à ajouter dans le repo :
 
 - `GOOGLE_SHEETS_ID`
 - `GOOGLE_SERVICE_ACCOUNT_JSON` — contenu **entier** du JSON du compte de service
 
-Le workflow `.github/workflows/scrape.yml` tourne tous les jours à 07:00 UTC (et manuellement via *Run workflow*).
+Le workflow `.github/workflows/scrape.yml` n’a **plus de cron** : lancement manuel uniquement via *Actions → Scrape jobs → Run workflow*.
 
 ## Déduplication
 

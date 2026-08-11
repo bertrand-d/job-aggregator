@@ -1,6 +1,8 @@
 .env
 .venv/
 venv/
+.venv/cacert-with-avast.pem
+cacert-with-avast.pem
 __pycache__/
 *.py[cod]
 *.egg-info/

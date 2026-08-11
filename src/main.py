@@ -26,12 +26,17 @@ from src.sources import (
     WelcomeToTheJungleSource,
 )
 from src.sources.base import BaseSource
+from src.ssl_fix import ensure_ssl_trust
 
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
 )
 logger = logging.getLogger("job-aggregator")
+
+# Avast (et co.) interceptent le HTTPS → sans ça : CERTIFICATE_VERIFY_FAILED
+ensure_ssl_trust()
+
 
 
 def build_sources() -> list[BaseSource]:
